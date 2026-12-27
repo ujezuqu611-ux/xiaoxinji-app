@@ -1,1 +1,93 @@
-Ly8g4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQCi8vIEN1c3RvbSBTZXJ2aWNlIFdvcmtlciBleHRlbnNpb25zIGZvciDlsI/lv4PmnLogUFdBCi8vIEltcG9ydGVkIGJ5IHRoZSBtYWluIFdvcmtib3gtZ2VuZXJhdGVkIFNXIHZpYSBpbXBvcnRTY3JpcHRzCi8vIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkAoKLy8g4pSA4pSA4pSAIEFVVE8tVVBEQVRFIFNBRkVUWSBORVQg4pSA4pSA4pSACi8vIFdoZW4gYSBuZXcgU1cgaW5zdGFsbHMgKHVwZGF0ZSBzY2VuYXJpbyksIHdlIG5vdGlmeSBhbGwgb3BlbiBwYWdlcy4KLy8gSWYgdGhlIHBhZ2UncyBSZWxvYWRQcm9tcHQgQUNLcyB3aXRoaW4gMzAgcywgaXQgaGFuZGxlcyB0aGUgVVggKGNhcmQgZXRjLikuCi8vIElmIG5vIEFDSyBjb21lcyAob2xkIGNvZGUsIHBhZ2UgY3Jhc2hlZCwgZXRjLiksIHdlIGF1dG8tc2tpcFdhaXRpbmcKLy8gc28gdGhlIHVwZGF0ZSBpcyBhcHBsaWVkIG9uIG5leHQgbmF2aWdhdGlvbiAvIHJlbG9hZC4KbGV0IHVwZGF0ZUFja25vd2xlZGdlZCA9IGZhbHNlOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdpbnN0YWxsJywgKGV2ZW50KSA9PiB7CiAgLy8gT25seSBydW4gdGhlIGF1dG8tdXBkYXRlIGxvZ2ljIHdoZW4gdGhpcyBpcyBhbiBVUERBVEUgKG5vdCBmaXJzdCBpbnN0YWxsKS4KICAvLyBPbiBmaXJzdCBpbnN0YWxsIHRoZXJlJ3Mgbm8gZXhpc3RpbmcgY29udHJvbGxlciwgc28gc2tpcC4KICBpZiAoIXNlbGYucmVnaXN0cmF0aW9uIHx8ICFzZWxmLnJlZ2lzdHJhdGlvbi5hY3RpdmUpIHJldHVybjsKCiAgZXZlbnQud2FpdFVudGlsKChhc3luYyAoKSA9PiB7CiAgICB0cnkgewogICAgICBjb25zdCBjbGllbnRzID0gYXdhaXQgc2VsZi5jbGllbnRzLm1hdGNoQWxsKHsgdHlwZTogJ3dpbmRvdycgfSk7CiAgICAgIGlmIChjbGllbnRzLmxlbmd0aCA+IDApIHsKICAgICAgICBjbGllbnRzLmZvckVhY2goYyA9PiBjLnBvc3RNZXNzYWdlKHsgdHlwZTogJ1NXX1VQREFURV9BVkFJTEFCTEUnIH0pKTsKICAgICAgfQogICAgfSBjYXRjaCAoZSkgewogICAgICAvLyBpZ25vcmUKICAgIH0KCiAgICAvLyBXYWl0IDMwIHMgZm9yIGFuIEFDSyBmcm9tIHRoZSBwYWdlJ3MgUmVsb2FkUHJvbXB0CiAgICBhd2FpdCBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgMzAwMDApKTsKCiAgICBpZiAoIXVwZGF0ZUFja25vd2xlZGdlZCkgewogICAgICAvLyBObyBBQ0sg4oaSIG9sZCBjb2RlIG9yIHVucmVzcG9uc2l2ZSBwYWdlIOKGkiBmb3JjZSBhY3RpdmF0ZQogICAgICBzZWxmLnNraXBXYWl0aW5nKCk7CiAgICB9CiAgfSkoKSk7Cn0pOwoKLy8g4pSA4pSA4pSAIEhhbmRsZSBub3RpZmljYXRpb24gY2xpY2s6IGZvY3VzL29wZW4gdGhlIFBXQSB3aW5kb3cg4pSA4pSA4pSACnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignbm90aWZpY2F0aW9uY2xpY2snLCAoZXZlbnQpID0+IHsKICBjb25zdCBub3RpZmljYXRpb24gPSBldmVudC5ub3RpZmljYXRpb247CiAgbm90aWZpY2F0aW9uLmNsb3NlKCk7CgogIC8vIEV4dHJhY3QgZGF0YSBmcm9tIHRoZSBub3RpZmljYXRpb24KICBjb25zdCBkYXRhID0gbm90aWZpY2F0aW9uLmRhdGEgfHwge307CiAgY29uc3QgdGFyZ2V0VXJsID0gZGF0YS5zZXNzaW9uSWQKICAgID8gYC8/b3BlbkNoYXQ9JHtkYXRhLnNlc3Npb25JZH1gCiAgICA6ICcvJzsKCiAgZXZlbnQud2FpdFVudGlsKAogICAgc2VsZi5jbGllbnRzLm1hdGNoQWxsKHsgdHlwZTogJ3dpbmRvdycsIGluY2x1ZGVVbmNvbnRyb2xsZWQ6IHRydWUgfSkudGhlbigoY2xpZW50TGlzdCkgPT4gewogICAgICAvLyBJZiBhIHdpbmRvdyBpcyBhbHJlYWR5IG9wZW4sIGZvY3VzIGl0CiAgICAgIGZvciAoY29uc3QgY2xpZW50IG9mIGNsaWVudExpc3QpIHsKICAgICAgICBpZiAoY2xpZW50LnVybC5pbmNsdWRlcyhzZWxmLnJlZ2lzdHJhdGlvbi5zY29wZSkgJiYgJ2ZvY3VzJyBpbiBjbGllbnQpIHsKICAgICAgICAgIC8vIFBvc3QgbWVzc2FnZSB0byB0aGUgY2xpZW50IHNvIGl0IGNhbiBuYXZpZ2F0ZSB0byB0aGUgcmlnaHQgY2hhdAogICAgICAgICAgY2xpZW50LnBvc3RNZXNzYWdlKHsKICAgICAgICAgICAgdHlwZTogJ05PVElGSUNBVElPTl9DTElDSycsCiAgICAgICAgICAgIHNlc3Npb25JZDogZGF0YS5zZXNzaW9uSWQsCiAgICAgICAgICAgIHBlcnNvbmFJZDogZGF0YS5wZXJzb25hSWQsCiAgICAgICAgICB9KTsKICAgICAgICAgIHJldHVybiBjbGllbnQuZm9jdXMoKTsKICAgICAgICB9CiAgICAgIH0KICAgICAgLy8gTm8gZXhpc3Rpbmcgd2luZG93IOKAlCBvcGVuIGEgbmV3IG9uZQogICAgICBpZiAoc2VsZi5jbGllbnRzLm9wZW5XaW5kb3cpIHsKICAgICAgICByZXR1cm4gc2VsZi5jbGllbnRzLm9wZW5XaW5kb3codGFyZ2V0VXJsKTsKICAgICAgfQogICAgfSkKICApOwp9KTsKCi8vIEhhbmRsZSBub3RpZmljYXRpb24gY2xvc2UgKG9wdGlvbmFsIGFuYWx5dGljcy9jbGVhbnVwKQpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ25vdGlmaWNhdGlvbmNsb3NlJywgKGV2ZW50KSA9PiB7CiAgLy8gTm8tb3AgZm9yIG5vdywgYnV0IGF2YWlsYWJsZSBmb3IgZnV0dXJlIGFuYWx5dGljcwp9KTsKCi8vIEhhbmRsZSBtZXNzYWdlcyBmcm9tIHRoZSBtYWluIHRocmVhZCAoa2VlcGFsaXZlIHBpbmdzLCBTS0lQX1dBSVRJTkcsIEFDS3MsIGV0Yy4pCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignbWVzc2FnZScsIChldmVudCkgPT4gewogIGlmICghZXZlbnQuZGF0YSkgcmV0dXJuOwogIAogIGlmIChldmVudC5kYXRhLnR5cGUgPT09ICdrZWVwYWxpdmUtcGluZycpIHsKICAgIC8vIEp1c3QgYWNrbm93bGVkZ2Ug4oCUIGtlZXBpbmcgdGhlIFNXIGFsaXZlCiAgICAvLyBObyByZXNwb25zZSBuZWVkZWQ7IHRoZSBwaW5nIGl0c2VsZiBwcmV2ZW50cyBTVyBmcm9tIGdvaW5nIGlkbGUKICB9CiAgCiAgaWYgKGV2ZW50LmRhdGEudHlwZSA9PT0gJ1NLSVBfV0FJVElORycpIHsKICAgIHNlbGYuc2tpcFdhaXRpbmcoKTsKICB9CgogIC8vIEFDSyBmcm9tIFJlbG9hZFByb21wdCDigJQgaXQncyBoYW5kbGluZyB0aGUgdXBkYXRlIFVYLCBkb24ndCBhdXRvLXNraXBXYWl0aW5nCiAgaWYgKGV2ZW50LmRhdGEudHlwZSA9PT0gJ1NXX1VQREFURV9BQ0snKSB7CiAgICB1cGRhdGVBY2tub3dsZWRnZWQgPSB0cnVlOwogIH0KfSk7Cg==
+// ═══════════════════════════════════════════════
+// Custom Service Worker extensions for 小心机 PWA
+// Imported by the main Workbox-generated SW via importScripts
+// ═══════════════════════════════════════════════
+
+// ─── AUTO-UPDATE SAFETY NET ───
+// When a new SW installs (update scenario), we notify all open pages.
+// If the page's ReloadPrompt ACKs within 30 s, it handles the UX (card etc.).
+// If no ACK comes (old code, page crashed, etc.), we auto-skipWaiting
+// so the update is applied on next navigation / reload.
+let updateAcknowledged = false;
+
+self.addEventListener('install', (event) => {
+  // Only run the auto-update logic when this is an UPDATE (not first install).
+  // On first install there's no existing controller, so skip.
+  if (!self.registration || !self.registration.active) return;
+
+  event.waitUntil((async () => {
+    try {
+      const clients = await self.clients.matchAll({ type: 'window' });
+      if (clients.length > 0) {
+        clients.forEach(c => c.postMessage({ type: 'SW_UPDATE_AVAILABLE' }));
+      }
+    } catch (e) {
+      // ignore
+    }
+
+    // Wait 30 s for an ACK from the page's ReloadPrompt
+    await new Promise(resolve => setTimeout(resolve, 30000));
+
+    if (!updateAcknowledged) {
+      // No ACK → old code or unresponsive page → force activate
+      self.skipWaiting();
+    }
+  })());
+});
+
+// ─── Handle notification click: focus/open the PWA window ───
+self.addEventListener('notificationclick', (event) => {
+  const notification = event.notification;
+  notification.close();
+
+  // Extract data from the notification
+  const data = notification.data || {};
+  const targetUrl = data.sessionId
+    ? `/?openChat=${data.sessionId}`
+    : '/';
+
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clientList) => {
+      // If a window is already open, focus it
+      for (const client of clientList) {
+        if (client.url.includes(self.registration.scope) && 'focus' in client) {
+          // Post message to the client so it can navigate to the right chat
+          client.postMessage({
+            type: 'NOTIFICATION_CLICK',
+            sessionId: data.sessionId,
+            personaId: data.personaId,
+          });
+          return client.focus();
+        }
+      }
+      // No existing window — open a new one
+      if (self.clients.openWindow) {
+        return self.clients.openWindow(targetUrl);
+      }
+    })
+  );
+});
+
+// Handle notification close (optional analytics/cleanup)
+self.addEventListener('notificationclose', (event) => {
+  // No-op for now, but available for future analytics
+});
+
+// Handle messages from the main thread (keepalive pings, SKIP_WAITING, ACKs, etc.)
+self.addEventListener('message', (event) => {
+  if (!event.data) return;
+  
+  if (event.data.type === 'keepalive-ping') {
+    // Just acknowledge — keeping the SW alive
+    // No response needed; the ping itself prevents SW from going idle
+  }
+  
+  if (event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+
+  // ACK from ReloadPrompt — it's handling the update UX, don't auto-skipWaiting
+  if (event.data.type === 'SW_UPDATE_ACK') {
+    updateAcknowledged = true;
+  }
+});
