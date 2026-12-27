@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/pwa-192x192.png" />
+    <!-- Apple Touch Icon: iOS uses this for home screen (MUST be PNG, not SVG) -->
+    <link rel="apple-touch-icon" href="/pwa-192x192.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="A minimalist RP chat application with WeChat style" />
+    <meta name="theme-color" content="#F5F5F7" />
+    <!-- iOS PWA: ensure full screen coverage -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="小心机" />
+    <title>小心机</title>
+    <style>
+      /*
+       * PWA full-bleed layout
+       * - html/body fill the entire viewport (including safe areas via viewport-fit=cover)
+       * - #root is fixed inset:0 to cover the full visual viewport
+       * - Safe-area padding is handled by app components, not by #root offset
+       * - overscroll-behavior prevents pull-to-refresh / bounce that reveals gaps
+       */
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        /* dvh fallback for browsers that support it — avoids bottom gap from URL bar */
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow: hidden;
+        background: #F5F5F7;
+        -webkit-text-size-adjust: 100%;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: none;
+        /* Prevent iOS rubber-band bounce */
+        touch-action: manipulation;
+      }
+      #root {
+        position: fixed;
+        top: env(safe-area-inset-top, 0px);
+        left: 0;
+        right: 0;
+        bottom: 0;
+        overflow: hidden;
+        background: #F5F5F7;
+        padding: 0;
+        margin: 0;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-DhJKDi0f.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-icons-D-nwfEBM.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-charts-DGYvFbNY.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-radix-xIgl4-VP.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-utils-BUxanOeb.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-motion-bV-pofeB.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Cnnl2UVz.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
