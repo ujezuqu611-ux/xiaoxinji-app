@@ -1,0 +1,1 @@
+function t1(n,y){for(var h=0;h<y.length;h++){const i=y[h];if(typeof i!="string"&
